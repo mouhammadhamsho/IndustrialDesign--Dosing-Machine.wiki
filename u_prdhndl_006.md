@@ -1,0 +1,2 @@
+# Testing Product Handler Unit ExtraWeight
+If **ExtractedWeight** > **TargetWeight**. Then **sDone** is activated. **ExtraWeight**= **ExtractedWeight**-**TargetWeight**. And  **sDosing** is deactivated

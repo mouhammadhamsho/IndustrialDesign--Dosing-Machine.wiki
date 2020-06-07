@@ -36,6 +36,6 @@
 * [u_ao_003](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_ao_003)
 
 # Proximity unit Test
-*[u_px_init](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_px_init)
-*[u_px_000](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_px_000)
-*[u_px_001](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_px_001)
+* [u_px_init](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_px_init)
+* [u_px_000](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_px_000)
+* [u_px_001](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_px_001)

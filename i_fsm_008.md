@@ -1,0 +1,2 @@
+# Testing Controller Unit Transition to State 3,4
+If **State** is 2, and if **StatusDosing Done** is True, Then **MixerStartTimer** should be True, **MotorDoser** 1/2 should be False. And  **State** should transit to 4.

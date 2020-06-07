@@ -39,3 +39,7 @@
 * [u_px_init](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_px_init)
 * [u_px_000](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_px_000)
 * [u_px_001](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_px_001)
+
+# MixerTimer unit Test
+* [u_mx_init](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_mx_init)
+* [u_mx_000](https://github.com/mouhammadhamsho/IndustrialDesign--Dosing-Machine/wiki/u_mx_000)

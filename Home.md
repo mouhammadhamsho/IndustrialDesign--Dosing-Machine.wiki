@@ -1,1 +1,1 @@
-Welcome to the IndustrialDesign--Dosing-Machine wiki!
+This Wiki contains the Unit and Integration testing requirement for the 1-stage doser machine
